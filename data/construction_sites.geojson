@@ -1,0 +1,145 @@
+
+ {
+ "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Death Star HQ Expansion",
+        "Type": "Commercial",
+        "Contractor": "Turner Construction",
+        "StartDate": "2024-03-01",
+        "EndDate": "2026-06-30",
+        "Status": "Ongoing"
+      },
+      "geometry": { "type": "Point", "coordinates": [-105.595, 41.312] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Microsoft HR Ranch Road Datacenter",
+        "Type": "Commercial",
+        "Contractor": "Microsoft",
+        "StartDate": "2023-06-15",
+        "EndDate": "2026-12-01",
+        "Status": "Ongoing",
+        "Source": "https://local.microsoft.com/blog/hr-ranch-road-datacenter-construction/"
+      },
+      "geometry": { "type": "Point", "coordinates": [-104.800, 41.134] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Liberty Square Apartments",
+        "Type": "Residential",
+        "Contractor": "Casper Housing Authority",
+        "StartDate": "2021-01-01",
+        "EndDate": "2023-12-31",
+        "Status": "Completed",
+        "Source": "https://www.chaoffice.org/communities/liberty-square-apartments"
+      },
+      "geometry": { "type": "Point", "coordinates": [-106.313, 42.866] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Stockholm Royal Seaport",
+        "Type": "Residential",
+        "Contractor": "Stockholm City Development",
+        "StartDate": "2024-05-01",
+        "EndDate": "2030-12-31",
+        "Status": "Ongoing",
+        "Source": "https://vaxer.stockholm/en/areas/city-development-areas/stockholm-royal-seaport/"
+      },
+      "geometry": { "type": "Point", "coordinates": [18.0967, 59.3520] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Dubai Creek Harbour Development",
+        "Type": "Commercial",
+        "Contractor": "Emaar Properties",
+        "StartDate": "2022-01-10",
+        "EndDate": "2026-08-20",
+        "Status": "Ongoing",
+        "Source": "https://communities.emaar.com/en/communities/dubai-creek-harbour/"
+      },
+      "geometry": { "type": "Point", "coordinates": [55.3510, 25.1863] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Azabudai Hills Redevelopment",
+        "Type": "Commercial",
+        "Contractor": "Mori Building Co.",
+        "StartDate": "2019-08-01",
+        "EndDate": "2025-10-25",
+        "Status": "Completed",
+        "Source": "https://www.mori.co.jp/en/projects/azabudaihills/"
+      },
+      "geometry": { "type": "Point", "coordinates": [139.7414, 35.6580] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Western Harbour Tunnel and Warringah Freeway Upgrade",
+        "Type": "Infrastructure",
+        "Contractor": "Transport for NSW",
+        "StartDate": "2022-03-01",
+        "EndDate": "2028-12-01",
+        "Status": "Ongoing",
+        "Source": "https://www.transport.nsw.gov.au/projects/current-projects/western-harbour-tunnel-and-warringah-freeway-upgrade"
+      },
+      "geometry": { "type": "Point", "coordinates": [151.2015, -33.8550] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Grand Paris Express Line 15",
+        "Type": "Infrastructure",
+        "Contractor": "Société des grands projets",
+        "StartDate": "2021-07-01",
+        "EndDate": "2026-12-31",
+        "Status": "Ongoing",
+        "Source": "https://www.grandparisexpress.fr/"
+      },
+      "geometry": { "type": "Point", "coordinates": [2.3556, 48.8667] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "Siemensstadt Square Innovation District",
+        "Type": "Commercial",
+        "Contractor": "Siemens AG",
+        "StartDate": "2022-06-01",
+        "EndDate": "2026-06-01",
+        "Status": "Ongoing",
+        "Source": "https://www.siemensstadt.siemens.com/en"
+      },
+      "geometry": { "type": "Point", "coordinates": [13.2460, 52.5300] }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "ProjectName": "East Side Coastal Resiliency Project (NYC)",
+        "Type": "Infrastructure",
+        "Contractor": "NYC Department of Design and Construction",
+        "StartDate": "2022-05-01",
+        "EndDate": "2027-09-01",
+        "Status": "Ongoing",
+        "Source": "https://www.nyc.gov/site/escr/index.page"
+      },
+      "geometry": { "type": "Point", "coordinates": [-73.9730, 40.7260] }
+    }
+
+  ]
+}

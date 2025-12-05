@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Death Star Construction Site Monitoring Map</title>
+
+  
+  <link rel="stylesheet" href="https://js.arcgis.com/4.33/@arcgis/core/assets/esri/themes/light/main.css">
+
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div id="controls">
+    <h3>Filter Projects</h3>
+    <button class="filter-btn" data-type="All">All</button>
+    <button class="filter-btn" data-type="Residential">Residential</button>
+    <button class="filter-btn" data-type="Commercial">Commercial</button>
+    <button class="filter-btn" data-type="Infrastructure">Infrastructure</button>
+    <br>
+    <button id="heatmapToggle">Show Heatmap</button>
+  </div>
+
+  
+  <div id="viewDiv"></div>
+
+  
+  <script type="module" src="main.js"></script>
+</body>
+</html>
+
